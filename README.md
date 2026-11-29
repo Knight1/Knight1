@@ -11,6 +11,7 @@
 [SA5+ ble tool](https://github.com/Knight1/vanmoof-ble)  
 [canbus analyzer](https://github.com/Knight1/vanmoof-canbus)  
 [repair manuals](https://github.com/Knight1/vanmoof-repair)  
+[chwdt/vanmoof-tools](https://github.com/chwdt/vanmoof-tools)
 
 #### VanMoof Decompilation
 
